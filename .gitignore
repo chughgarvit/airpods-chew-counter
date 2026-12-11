@@ -1,0 +1,12 @@
+/0_almonds/
+*.zip
+*.mp4
+*.pdf
+*.pptx
+/adaptive_chew_counter.py
+/adaptive_results/
+/improve_experiments.py
+/improve_results/
+/make_deck.js
+.ipynb_checkpoints/
+__pycache__/
