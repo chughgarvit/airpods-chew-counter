@@ -21,6 +21,5 @@ Leave-one-session-out, 11 sessions, 636 chews.
 | MAPE | 6.4% | 4.8% |
 | Worst session | 13 | 8 |
 
-Not significant (p = 0.38).
 
 `bitesense_chew_counter.py` runs the baseline on its own: `python bitesense_chew_counter.py 0_almonds --plots`
