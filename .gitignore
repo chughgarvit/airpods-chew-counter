@@ -10,3 +10,5 @@
 /make_deck.js
 .ipynb_checkpoints/
 __pycache__/
+/bitesense_chew_counter.py
+/bitesense_results/
